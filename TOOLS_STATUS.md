@@ -1,7 +1,7 @@
-## Tool Version Check — Mon Dec  7 07:05:34 UTC 2026
+## Tool Version Check — Tue Dec  8 01:35:23 UTC 2026
 
 | subfinder | v2.17.0 |
-| httpx | v1.13.0 |
+| httpx | v1.13.1 |
 | nuclei | v3.11.1 |
 | ffuf | unknown |
 | dalfox | unknown |
